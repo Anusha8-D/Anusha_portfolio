@@ -1,0 +1,96 @@
+.contact {
+  padding: 280px 60px;
+  background: #000;
+  text-align: center;
+}
+
+.contact h2 {
+  color: #00ff99;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  color: #ccc;
+  margin: 5px 0;
+}
+
+.contact-modal-overlay {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.75);
+  z-index: 999;
+}
+
+.contact-modal {
+  background: #080808;
+  border: 2px solid #00ff99;
+  border-radius: 16px;
+  width: min(90%, 560px);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 30px;
+  position: relative;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.75);
+}
+
+.close-modal {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  border: none;
+  background: transparent;
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.contact-modal h2 {
+  color: #00ff99;
+  margin-bottom: 12px;
+}
+
+.contact-description {
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  border: 1px solid #1f1f1f;
+  background: #0f0f0f;
+  color: #fff;
+  padding: 12px 14px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: 2px solid #00ff99;
+}
+
+.submit-btn {
+  width: 100%;
+  background: #00ff99;
+  color: #000;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-success {
+  text-align: center;
+  color: #fff;
+}
+
+.contact-success p {
+  margin: 6px 0;
+}

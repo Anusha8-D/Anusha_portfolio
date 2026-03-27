@@ -1,0 +1,120 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #0f0f0f;
+  color: white;
+  flex-direction: row;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* LOGO */
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #00ff99;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  font-family: monospace;
+  font-size: 20px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+/* NAV LINKS CONTAINER */
+.nav-links {
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+/* LINKS */
+.nav-links a {
+  text-decoration: none;
+  color: gray;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #00ff99;
+}
+
+/* NAV BUTTONS */
+.nav-btn {
+  background: none;
+  border: none;
+  color: gray;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  font-family: inherit;
+  padding: 0;
+}
+
+.nav-btn:hover {
+  color: #00ff99;
+}
+
+/* HIRE ME BUTTON */
+.btn {
+  background: #00ff99;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-left: 15px;
+}
+
+.btn:hover {
+  opacity: 0.9;
+}
+
+/* navbar entry animation */
+.navbar {
+  animation: slideDown 0.7s ease forwards;
+}
+
+.nav-links li {
+  opacity: 0;
+  transform: translateY(-8px);
+  animation: linkFadeIn 0.6s ease forwards;
+}
+
+.nav-links li:nth-child(1) { animation-delay: 0.3s; }
+.nav-links li:nth-child(2) { animation-delay: 0.45s; }
+.nav-links li:nth-child(3) { animation-delay: 0.6s; }
+.nav-links li:nth-child(4) { animation-delay: 0.75s; }
+.nav-links li:nth-child(5) { animation-delay: 0.9s; }
+
+.nav-btn.active,
+.nav-btn:focus,
+.nav-btn:hover {
+  color: #00ff99;
+  outline: none;
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes linkFadeIn {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}

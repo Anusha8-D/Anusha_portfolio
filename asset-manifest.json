@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/Anusha_portfolio/static/css/main.125b582f.css",
+    "main.js": "/Anusha_portfolio/static/js/main.8feb1a0e.js",
+    "static/js/453.635f5f07.chunk.js": "/Anusha_portfolio/static/js/453.635f5f07.chunk.js",
+    "static/media/image001.png": "/Anusha_portfolio/static/media/image001.ccad954c14165535bc2f.png",
+    "index.html": "/Anusha_portfolio/index.html",
+    "main.125b582f.css.map": "/Anusha_portfolio/static/css/main.125b582f.css.map",
+    "main.8feb1a0e.js.map": "/Anusha_portfolio/static/js/main.8feb1a0e.js.map",
+    "453.635f5f07.chunk.js.map": "/Anusha_portfolio/static/js/453.635f5f07.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.125b582f.css",
+    "static/js/main.8feb1a0e.js"
+  ]
+}
